@@ -31,7 +31,7 @@ export default function Home() {
             href={`https://wa.me/55${whatsappNumber}`}
             target="_blank"
             rel="noopener noreferrer"
-            className="bg-green-500 text-white px-8 py-4 rounded-lg text-lg font-semibold hover:bg-green-600 transition inline-block shadow-lg hover:scale-105 transform duration-200"
+            className="bg-amber-500 text-white px-8 py-4 rounded-lg text-lg font-semibold hover:bg-green-600 transition inline-block shadow-lg hover:scale-105 transform duration-200"
           >
             {siteConfig.hero.buttonText}
           </a>
@@ -56,7 +56,7 @@ export default function Home() {
               <h2 className="text-3xl font-bold mb-6 text-gray-800 relative inline-block">
                 {siteConfig.about.title}
                 {/* Detalhe visual: sublinhado sutil */}
-                <span className="absolute bottom-0 left-0 w-1/2 h-1 bg-blue-600 rounded-full"></span>
+                <span className="absolute bottom-0 left-0 w-1/2 h-1 bg-rose-500 rounded-full"></span>
               </h2>
               <p className="text-lg text-gray-600 mb-8 leading-relaxed">
                 {siteConfig.about.description}
@@ -65,7 +65,7 @@ export default function Home() {
                 {siteConfig.about.features.map((feature, index) => (
                   // Cards brancos pequenos para destacar os diferenciais
                   <div key={index} className="flex items-center space-x-3 p-3 rounded-lg bg-white shadow-sm border border-slate-100">
-                    <span className="text-green-500 text-xl font-bold">✓</span>
+                    <span className="text-amber-500 text-xl font-bold">✓</span>
                     <span className="font-medium text-gray-700">{feature}</span>
                   </div>
                 ))}
@@ -96,7 +96,7 @@ export default function Home() {
           className="bg-slate-50 flex flex-col h-full p-6 rounded-2xl border border-slate-100 transition-all duration-300 group hover:shadow-xl hover:border-blue-100 hover:-translate-y-1"
         >
           {/* Título Maior e em Azul */}
-          <h3 className="text-xl font-bold mb-4 text-blue-700 group-hover:text-blue-600 transition-colors">
+          <h3 className="text-xl font-bold mb-4 text-rose-600 group-hover:text-rose-500 transition-colors">
             {service.title}
           </h3>
           
@@ -111,8 +111,8 @@ export default function Home() {
             target="_blank"
             rel="noopener noreferrer"
             className="w-full flex items-center justify-center gap-2 py-3 rounded-xl font-medium transition-all duration-300
-                     bg-white text-blue-600 border border-blue-100 shadow-sm
-                     hover:bg-blue-600 hover:text-white hover:border-transparent hover:shadow-md"
+                     bg-white text-rose-500 border border-blue-100 shadow-sm
+                     hover:bg-rose-500 hover:text-white hover:border-transparent hover:shadow-md"
           >
             <span className="text-lg">📅</span> {/* Ícone de calendário neutro */}
             Agendar
@@ -172,7 +172,7 @@ export default function Home() {
           <p className="text-xl text-blue-200 mb-8 max-w-2xl mx-auto">
             {siteConfig.contact.subtitle}
           </p>
-          <div className="inline-block bg-blue-800/50 backdrop-blur-sm px-8 py-3 rounded-full mb-10 border border-blue-700">
+          <div className="inline-block bg-blue-800/50 backdrop-blur-sm px-8 py-3 rounded-full mb-10 border border-rose-600">
             🕒 {siteConfig.contact.openingHours}
           </div>
           <br />
@@ -180,7 +180,7 @@ export default function Home() {
             href={`https://wa.me/55${whatsappNumber}`}
             target="_blank"
             rel="noopener noreferrer"
-            className="bg-green-500 text-white px-10 py-4 rounded-full text-xl font-bold hover:bg-green-400 transition shadow-xl hover:shadow-green-900/20 transform hover:-translate-y-1"
+            className="bg-amber-500 text-white px-10 py-4 rounded-full text-xl font-bold hover:bg-green-400 transition shadow-xl hover:shadow-green-900/20 transform hover:-translate-y-1"
           >
             Agendar Agora
           </a>

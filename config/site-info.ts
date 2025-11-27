@@ -1,104 +1,101 @@
 // src/config/site-info.ts
+
 export const siteConfig = {
-  // Informações básicas do negócio
-  businessName: "Fisio exemplo",
-  phone: "(51) 980106108",
-  address: "Rua Exemplo, 123 - Porto Alegre, RS",
-  email: "azirmatheus@gmail.com.br",
+  businessName: "Lumière Estética Avançada",
+  phone: "(51) 99888-7777",
+  address: "Av. Wenceslau Escobar, 1800 - Porto Alegre",
+  email: "contato@lumiereestetica.com.br",
   
-  // Redes sociais
-  instagram: "@matheusazir",
-  facebook: "exemplo",
-  googleMapsLink: "https://maps.google.com/?q=Fisio+Vitalita+Porto+Alegre",
+  instagram: "@lumiere.estetica",
+  facebook: "lumiereestetica",
+  googleMapsLink: "LinkDoMapsAqui",
   
-  // Conteúdo das seções
+  // Embed do Google Maps (Exemplo genérico)
+  contact: {
+    title: "Agende sua Avaliação",
+    subtitle: "Venha conhecer nosso espaço e realçar sua beleza natural.",
+    openingHours: "Segunda a Sábado: 9h às 19h",
+    googleMapsEmbedUrl: "https://www.google.com/maps/embed?..." 
+  },
+
   hero: {
-    title: "Recupere sua qualidade de vida",
-    subtitle: "Especialistas em Fisioterapia e Pilates",
-    buttonText: "Agendar Consulta",
-    backgroundImage: "/gallery/hero-bg.jpg"
+    title: "Sua melhor versão começa aqui",
+    subtitle: "Tratamentos estéticos de alta performance com tecnologia de ponta e resultados naturais.",
+    buttonText: "Agendar Avaliação Gratuita",
+    backgroundImage: "/gallery/hero-estetica.jpg" // Vamos baixar essa foto
   },
   
   about: {
-    title: "Sobre Nós",
-    description: "Na Fisio exemplo, acreditamos que cada paciente é único. Nossa abordagem humanizada e técnica especializada garantem os melhores resultados na sua reabilitação.",
-    image: "/gallery/about-image.jpg",
+    title: "Excelência em Estética",
+    description: "Na Lumière, unimos ciência e arte para entregar resultados que elevam sua autoestima. Nossa equipe é formada por biomédicas e esteticistas certificadas internacionalmente.",
+    image: "/gallery/about-estetica.jpg",
     features: [
-      "Atendimento personalizado",
-      "Profissionais especializados", 
-      "Equipamentos modernos",
-      "Ambiente acolhedor"
+      "Tecnologia de última geração",
+      "Protocolos exclusivos", 
+      "Produtos premium",
+      "Ambiente relaxante e privativo"
     ]
   },
   
   services: {
-    title: "Nossos Serviços",
+    title: "Nossos Protocolos",
     items: [
       {
-        title: "Fisioterapia Ortopédica",
-        description: "Tratamento de lesões musculoesqueléticas"
+        title: "Harmonização Facial",
+        description: "Preenchimento, Botox e Bioestimuladores para rejuvenescer com naturalidade."
       },
       {
-        title: "Pilates",
-        description: "Melhora da postura e fortalecimento muscular"
+        title: "Botox (Toxina Botulínica)",
+        description: "Prevenção e tratamento de rugas de expressão para um rosto mais leve."
       },
       {
-        title: "Fisioterapia Neurológica",
-        description: "Reabilitação para condições neurológicas"
+        title: "Bioestimuladores de Colágeno",
+        description: "Recupere a firmeza da pele do rosto e corpo com Sculptra e Radiesse."
       },
       {
-        title: "RPG",
-        description: "Reeducação Postural Global"
+        title: "Limpeza de Pele Premium",
+        description: "Higienização profunda com hidratação e revitalização."
       }
     ]
   },
-  
-  contact: {
-    title: "Entre em Contato",
-    subtitle: "Estamos aqui para ajudar na sua recuperação",
-    openingHours: "Segunda a Sexta: 8h às 18h | Sábado: 8h às 12h",
-    googleMapsEmbedUrl: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3451.8576937276!2d-51.2294719!3d-30.1346347!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x951981f07dc13de1%3A0x795ab148f0cf20c0!2sAv.%20Tramanda%C3%AD%2C%20435%20-%20Ipanema%2C%20Porto%20Alegre%20-%20RS%2C%2091760-050!5e0!3m2!1spt-BR!2sbr!4v1716234567890!5m2!1spt-BR!2sbr"
 
-  },
-// NOVO: Seção da Equipe
   team: {
-    title: "Conheça Nossa Equipe",
+    title: "Especialistas em Beleza",
     members: [
       {
-        name: "Dra. Ana Silva",
-        role: "Fisioterapeuta",
-        crefito: "CREFITO 123456-F",
-        image: "/team/member-placeholder.jpg" // Foto genérica
+        name: "Dra. Juliana Costa",
+        role: "Biomédica Esteta",
+        crefito: "CRBM 1234",
+        image: "/team/member-estetica-1.jpg"
       },
       {
-        name: "Dr. Carlos Santos",
-        role: "Osteopata",
-        crefito: "CREFITO 654321-F",
-        image: "/team/member2-placeholder.jpg" // Foto genérica
+        name: "Camila Rocha",
+        role: "Esteticista Facial",
+        crefito: "Técnica Certificada",
+        image: "/team/member-estetica-2.jpg"
       }
     ]
   },
 
-  // NOVO: Seção de Depoimentos (Prova Social)
   testimonials: {
-    title: "O que dizem nossos pacientes",
+    title: "Histórias de Transformação",
     items: [
       {
-        name: "Maria Oliveira",
-        role: "Paciente de Pilates",
-        quote: "Cheguei com dores nas costas e hoje sou outra pessoa. O ambiente é maravilhoso e os profissionais muito atenciosos.",
-        image: "" // Pode deixar vazio se não tiver foto
-      },
-      {
-        name: "João Pereira",
-        role: "Reabilitação de Joelho",
-        quote: "Recuperação muito mais rápida do que eu esperava. Recomendo a todos que precisam de fisioterapia séria.",
+        name: "Amanda Souza",
+        role: "Harmonização Facial",
+        quote: "Amei o resultado! Ficou super natural, exatamente como eu queria. A Dra. Juliana é uma artista.",
         image: ""
       },
       {
-        name: "Fernanda Costa",
-        role: "RPG",
-        quote: "Minha postura melhorou 100%. As sessões são ótimas e o atendimento é pontual.",
+        name: "Beatriz Lima",
+        role: "Botox Preventivo",
+        quote: "Faço meu botox aqui há 2 anos e não troco. Atendimento impecável e mão super leve.",
+        image: ""
+      },
+      {
+        name: "Carla Mendes",
+        role: "Tratamento Corporal",
+        quote: "Fiz o protocolo de bioestimulador e minha pele mudou completamente. Recomendo!",
         image: ""
       }
     ]

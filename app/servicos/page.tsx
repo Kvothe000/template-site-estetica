@@ -19,7 +19,7 @@ export default function Services() {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto">
           {siteConfig.services.items.map((service, index) => (
             <div key={index} className="bg-white rounded-2xl shadow-sm border border-gray-100 p-8 hover:shadow-xl transition duration-300 group">
-              <h2 className="text-2xl font-bold mb-4 text-blue-600 group-hover:text-blue-700 transition">
+              <h2 className="text-2xl font-bold mb-4 text-rose-500 group-hover:text-rose-600 transition">
                 {service.title}
               </h2>
               <p className="text-gray-600 mb-8 leading-relaxed h-24 overflow-hidden">
@@ -31,7 +31,7 @@ export default function Services() {
                 href={`https://wa.me/55${whatsappNumber}?text=Olá! Gostaria de saber mais sobre o tratamento de ${encodeURIComponent(service.title)}`}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-full flex items-center justify-center gap-2 bg-gray-50 text-gray-800 px-6 py-3 rounded-lg font-medium hover:bg-green-500 hover:text-white transition-all duration-300 border border-gray-200 hover:border-green-500"
+                className="w-full flex items-center justify-center gap-2 bg-gray-50 text-gray-800 px-6 py-3 rounded-lg font-medium hover:bg-amber-500 hover:text-white transition-all duration-300 border border-gray-200 hover:border-amber-500"
               >
                 <span>💬</span> Agendar {service.title}
               </a>

@@ -20,7 +20,7 @@ export default function Contact() {
             
             {/* Card Endereço */}
             <div className="flex items-start space-x-4">
-              <div className="bg-blue-100 p-3 rounded-full text-blue-600">
+              <div className="bg-blue-100 p-3 rounded-full text-rose-500">
                 <MapPin size={24} />
               </div>
               <div>
@@ -58,7 +58,7 @@ export default function Contact() {
               href={`https://wa.me/55${whatsappNumber}`}
               target="_blank"
               rel="noopener noreferrer"
-              className="w-full bg-green-500 text-white text-center py-4 rounded-xl font-bold text-lg hover:bg-green-600 transition shadow-lg transform hover:-translate-y-1 flex items-center justify-center gap-2"
+              className="w-full bg-amber-500 text-white text-center py-4 rounded-xl font-bold text-lg hover:bg-green-600 transition shadow-lg transform hover:-translate-y-1 flex items-center justify-center gap-2"
             >
               <span>💬</span> Agendar pelo WhatsApp
             </a>

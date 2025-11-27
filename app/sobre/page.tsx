@@ -28,7 +28,7 @@ export default function About() {
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                 {siteConfig.about.features.map((feature, index) => (
                   <div key={index} className="flex items-center space-x-3">
-                    <span className="text-green-500 text-xl">✓</span>
+                    <span className="text-amber-500 text-xl">✓</span>
                     <span className="text-gray-700">{feature}</span>
                   </div>
                 ))}

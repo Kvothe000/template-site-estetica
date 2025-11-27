@@ -25,17 +25,17 @@ export default function Header() {
       <div className="container mx-auto px-4 py-4">
         <div className="flex justify-between items-center">
           
-          <Link href="/" className="text-2xl font-bold text-blue-600 z-50">
+          <Link href="/" className="text-2xl font-bold text-rose-500 z-50">
             {siteConfig.businessName}
           </Link>
 
           {/* --- DESKTOP NAV --- */}
           <nav className="hidden md:flex items-center space-x-8">
-            <Link href="/" className="text-gray-700 hover:text-blue-600 font-medium transition">Início</Link>
+            <Link href="/" className="text-gray-700 hover:text-rose-500 font-medium transition">Início</Link>
             
             {/* DROPDOWN DESKTOP (Hover CSS puro + Group) */}
             <div className="relative group">
-              <button className="flex items-center text-gray-700 hover:text-blue-600 font-medium transition focus:outline-none">
+              <button className="flex items-center text-gray-700 hover:text-rose-500 font-medium transition focus:outline-none">
                 A Clínica <ChevronDown size={16} className="ml-1 group-hover:rotate-180 transition-transform duration-200"/>
               </button>
               
@@ -46,7 +46,7 @@ export default function Header() {
                     <Link 
                       key={link.href}
                       href={link.href} 
-                      className="block px-4 py-2 text-gray-600 hover:bg-blue-50 hover:text-blue-600 transition"
+                      className="block px-4 py-2 text-gray-600 hover:bg-blue-50 hover:text-rose-500 transition"
                     >
                       {link.name}
                     </Link>
@@ -55,14 +55,14 @@ export default function Header() {
               </div>
             </div>
 
-            <Link href="/servicos" className="text-gray-700 hover:text-blue-600 font-medium transition">Serviços</Link>
-            <Link href="/contato" className="text-gray-700 hover:text-blue-600 font-medium transition">Contato</Link>
+            <Link href="/servicos" className="text-gray-700 hover:text-rose-500 font-medium transition">Serviços</Link>
+            <Link href="/contato" className="text-gray-700 hover:text-rose-500 font-medium transition">Contato</Link>
             
             <a
               href={`https://wa.me/55${whatsappNumber}`}
               target="_blank"
               rel="noopener noreferrer"
-              className="bg-green-500 text-white px-6 py-2.5 rounded-full hover:bg-green-600 transition flex items-center space-x-2 shadow-md hover:shadow-lg transform hover:-translate-y-0.5"
+              className="bg-amber-500 text-white px-6 py-2.5 rounded-full hover:bg-green-600 transition flex items-center space-x-2 shadow-md hover:shadow-lg transform hover:-translate-y-0.5"
             >
               <span>📱</span>
               <span className="font-bold text-sm">{siteConfig.hero.buttonText}</span>
@@ -99,7 +99,7 @@ export default function Header() {
                   <Link 
                     key={link.href}
                     href={link.href}
-                    className="text-gray-600 p-2 hover:text-blue-600 text-sm"
+                    className="text-gray-600 p-2 hover:text-rose-500 text-sm"
                     onClick={() => setIsMenuOpen(false)}
                   >
                     {link.name}
@@ -121,7 +121,7 @@ export default function Header() {
               href={`https://wa.me/55${whatsappNumber}`}
               target="_blank"
               rel="noopener noreferrer"
-              className="bg-green-500 text-white w-full py-4 rounded-xl hover:bg-green-600 transition flex justify-center items-center space-x-2 text-lg font-bold shadow-lg"
+              className="bg-amber-500 text-white w-full py-4 rounded-xl hover:bg-green-600 transition flex justify-center items-center space-x-2 text-lg font-bold shadow-lg"
               onClick={() => setIsMenuOpen(false)}
             >
               <span>📱</span>
